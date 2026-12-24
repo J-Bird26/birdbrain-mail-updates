@@ -1,0 +1,144 @@
+{
+  "personal": {
+    "version": "0.17.3",
+    "url": null,
+    "changes": [
+      {
+        "version": "0.17.3",
+        "date": "2026-12-24",
+        "notes": [
+          "BirdBrain Mail tells you when a newer version is out. You can turn this off in Settings → General.",
+          "What's new: this list of changes, in Settings → General.",
+          "Fixed: the Label button could say \"No labels yet\" when you do have labels."
+        ]
+      },
+      {
+        "version": "0.17.2",
+        "date": null,
+        "notes": [
+          "The Attach menu shows your 7 newest recent files. Browse… is still there for anything else."
+        ]
+      },
+      {
+        "version": "0.17.1",
+        "date": null,
+        "notes": [
+          "The Attach menu lists recent files from anywhere on the computer: opened, downloaded or saved from email."
+        ]
+      },
+      {
+        "version": "0.17.0",
+        "date": null,
+        "notes": [
+          "Nest connection: send emails to Nest as tasks or notes, by hand or with a rule. Off until you turn it on in Settings → Integrations."
+        ]
+      },
+      {
+        "version": "0.16.4",
+        "date": null,
+        "notes": [
+          "Saving an attachment asks where to put it, and Save all asks for a folder."
+        ]
+      },
+      {
+        "version": "0.16.3",
+        "date": null,
+        "notes": [
+          "Settings and sign-ins are locked in a new way. After updating, don't go back to an older version on the same computer."
+        ]
+      },
+      {
+        "version": "0.16.2",
+        "date": null,
+        "notes": [
+          "Long conversations fold up, so the email you opened is easier to reach."
+        ]
+      },
+      {
+        "version": "0.16.1",
+        "date": null,
+        "notes": [
+          "Rules can forward emails to one or more addresses."
+        ]
+      },
+      {
+        "version": "0.16.0",
+        "date": null,
+        "notes": [
+          "Contacts come in from Microsoft, Google, Yahoo and iCloud address books."
+        ]
+      }
+    ]
+  },
+  "shared": {
+    "version": "0.17.3",
+    "url": "https://github.com/J-Bird26/birdbrain-mail-updates/releases/download/v0.17.3/BirdBrainMail-0.17.3-Windows-Shared.zip",
+    "changes": [
+      {
+        "version": "0.17.3",
+        "date": "2026-12-24",
+        "notes": [
+          "BirdBrain Mail tells you when a newer version is out. You can turn this off in Settings → General.",
+          "What's new: this list of changes, in Settings → General.",
+          "Fixed: the Label button could say \"No labels yet\" when you do have labels."
+        ]
+      },
+      {
+        "version": "0.17.2",
+        "date": null,
+        "notes": [
+          "The Attach menu shows your 7 newest recent files. Browse… is still there for anything else."
+        ]
+      },
+      {
+        "version": "0.17.1",
+        "date": null,
+        "notes": [
+          "The Attach menu lists recent files from anywhere on the computer: opened, downloaded or saved from email."
+        ]
+      },
+      {
+        "version": "0.17.0",
+        "date": null,
+        "notes": [
+          "Nest connection: send emails to Nest as tasks or notes, by hand or with a rule. Off until you turn it on in Settings → Integrations."
+        ]
+      },
+      {
+        "version": "0.16.4",
+        "date": null,
+        "notes": [
+          "Saving an attachment asks where to put it, and Save all asks for a folder."
+        ]
+      },
+      {
+        "version": "0.16.3",
+        "date": null,
+        "notes": [
+          "Settings and sign-ins are locked in a new way. After updating, don't go back to an older version on the same computer."
+        ]
+      },
+      {
+        "version": "0.16.2",
+        "date": null,
+        "notes": [
+          "Long conversations fold up, so the email you opened is easier to reach."
+        ]
+      },
+      {
+        "version": "0.16.1",
+        "date": null,
+        "notes": [
+          "Rules can forward emails to one or more addresses."
+        ]
+      },
+      {
+        "version": "0.16.0",
+        "date": null,
+        "notes": [
+          "Contacts come in from Microsoft, Google, Yahoo and iCloud address books."
+        ]
+      }
+    ]
+  }
+}
