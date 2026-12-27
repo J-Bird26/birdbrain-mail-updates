@@ -1,8 +1,16 @@
 {
   "personal": {
-    "version": "0.17.3",
+    "version": "0.17.4",
     "url": null,
     "changes": [
+      {
+        "version": "0.17.4",
+        "date": "2026-12-24",
+        "notes": [
+          "Fixed: when an account needs you to sign in again, the message now has a Sign in again button.",
+          "Fixed: signing in again no longer clears your name on sent mail."
+        ]
+      },
       {
         "version": "0.17.3",
         "date": "2026-12-24",
@@ -71,9 +79,18 @@
     ]
   },
   "shared": {
-    "version": "0.17.3",
-    "url": "https://github.com/J-Bird26/birdbrain-mail-updates/releases/download/v0.17.3/BirdBrainMail-0.17.3-Windows-Shared.zip",
+    "version": "0.17.4",
+    "url": "https://github.com/J-Bird26/birdbrain-mail-updates/releases/download/v0.17.4/BirdBrainMail-0.17.4-Windows-Shared-Setup.exe",
     "changes": [
+      {
+        "version": "0.17.4",
+        "date": "2026-12-24",
+        "notes": [
+          "This download is one Setup file, so there is nothing to unzip: quit BirdBrain Mail, then open the file. If Windows says \"Windows protected your PC\", click More info, then Run anyway.",
+          "Fixed: when an account needs you to sign in again, the message now has a Sign in again button.",
+          "Fixed: signing in again no longer clears your name on sent mail."
+        ]
+      },
       {
         "version": "0.17.3",
         "date": "2026-12-24",
@@ -137,6 +154,72 @@
         "date": null,
         "notes": [
           "Contacts come in from Microsoft, Google, Yahoo and iCloud address books."
+        ]
+      }
+    ]
+  },
+  "android-shared": {
+    "version": "0.3.18",
+    "url": "https://github.com/J-Bird26/birdbrain-mail-updates/releases/download/android-v0.3.18/BirdBrainMail-0.3.18-android-Shared.apk",
+    "changes": [
+      {
+        "version": "0.3.18",
+        "date": "2026-12-27",
+        "notes": [
+          "Fixed: emails wider than the screen now shrink to fit instead of being cut off.",
+          "Fixed: pictures in emails show when you allow them. When they're hidden, they stay hidden while you reply.",
+          "Fixed: signing in again no longer clears your name on sent mail."
+        ]
+      },
+      {
+        "version": "0.3.17",
+        "date": "2026-12-24",
+        "notes": [
+          "BirdBrain Mail tells you when a newer version is out. You can turn this off in Settings → Updates.",
+          "What's new: this list of changes, in Settings → Updates."
+        ]
+      },
+      {
+        "version": "0.3.16",
+        "date": "2026-12-23",
+        "notes": [
+          "Choose what swiping an email right or left does, in Settings → Swiping."
+        ]
+      },
+      {
+        "version": "0.3.15",
+        "date": null,
+        "notes": [
+          "In a conversation, you can fold, hide or show the other emails above the one you opened."
+        ]
+      },
+      {
+        "version": "0.3.14",
+        "date": null,
+        "notes": [
+          "Settings → Notifications shows what is stopping notifications on this phone."
+        ]
+      },
+      {
+        "version": "0.3.13",
+        "date": null,
+        "notes": [
+          "Contacts come in from Microsoft, Google, Yahoo and iCloud address books.",
+          "You can rename your accounts."
+        ]
+      },
+      {
+        "version": "0.3.12",
+        "date": null,
+        "notes": [
+          "Notifications for new mail: how often, and for which accounts. Turn them on in Settings → Notifications."
+        ]
+      },
+      {
+        "version": "0.3.9",
+        "date": null,
+        "notes": [
+          "Filter your mail: unread, read, flagged or with attachments."
         ]
       }
     ]
