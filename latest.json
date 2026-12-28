@@ -80,7 +80,7 @@
   },
   "shared": {
     "version": "0.17.4",
-    "url": "https://github.com/J-Bird26/birdbrain-mail-updates/releases/download/v0.17.4/BirdBrainMail-0.17.4-Windows-Shared-Setup.exe",
+    "url": "https://github.com/J-Bird26/birdbrain-mail-updates/releases/tag/v0.17.4",
     "changes": [
       {
         "version": "0.17.4",
@@ -160,7 +160,7 @@
   },
   "android-shared": {
     "version": "0.3.18",
-    "url": "https://github.com/J-Bird26/birdbrain-mail-updates/releases/download/android-v0.3.18/BirdBrainMail-0.3.18-android-Shared.apk",
+    "url": "https://github.com/J-Bird26/birdbrain-mail-updates/releases/tag/android-v0.3.18",
     "changes": [
       {
         "version": "0.3.18",
